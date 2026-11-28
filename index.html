@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="校园集市项目案例。微信小程序实拍、同校面交流程、开发贡献与工程验收。">
+  <meta name="description" content="校园集市个人作品案例。我负责产品规格、五页视觉验收和技术交付推进。">
   <meta name="theme-color" content="#f8f8f2">
   <meta property="og:type" content="website">
   <meta property="og:title" content="校园集市 · CampusMarket">
-  <meta property="og:description" content="校园二手交易微信小程序。查看实拍、成交设计和工程验收。">
+  <meta property="og:description" content="校园二手交易微信小程序。查看我的产品定义、视觉验收和技术交付贡献。">
   <meta property="og:url" content="https://mdilleh.github.io/campusmarket-portfolio/">
   <meta property="og:image" content="https://mdilleh.github.io/campusmarket-portfolio/assets/preview.jpg">
   <meta property="og:image:width" content="1200">
@@ -24,8 +24,8 @@
     <header class="masthead">
       <a class="wordmark" href="#top" aria-label="CampusMarket，返回顶部"><span class="mark" aria-hidden="true"></span>CampusMarket</a>
       <nav aria-label="页面导航">
+        <a href="#contributions">我的贡献</a>
         <a href="#screens">产品实拍</a>
-        <a href="#contributions">开发贡献</a>
       </nav>
     </header>
     <main>
@@ -33,13 +33,43 @@
         <div class="hero-copy">
           <p class="kicker">个人作品 / 微信小程序</p>
           <h1 id="title">校园集市</h1>
-          <p class="lead">从发现同校闲置、聊天议价，到约在校园公共地点见面，买卖双方都能在小程序里确认交易。</p>
-          <a class="button" href="#flow">了解成交流程</a>
+          <p class="lead">一个校园二手交易小程序。我负责定义同校面交规则、制定视觉验收标准，并推进技术交付。</p>
+          <a class="button" href="#contributions">查看我的贡献</a>
         </div>
         <div class="hero-stage" aria-hidden="true">
           <img class="hero-wanted" src="assets/wanted.webp" alt="" width="518" height="1120">
           <img class="hero-home" src="assets/home.webp" alt="" width="518" height="1043" fetchpriority="high">
         </div>
+      </section>
+
+      <section class="contributions" id="contributions" aria-labelledby="contributions-title">
+        <h2 id="contributions-title">我的贡献</h2>
+        <div class="work">
+          <dl>
+            <div>
+              <dt>定义产品范围与交易规则</dt>
+              <dd>我把交易范围定在同校，确定一期采用「线下面交、用户自行付款」。我将聊天议价、公共地点预约、双人确认和互评排进成交路径，并要求每条关键需求对应验收测试。</dd>
+            </div>
+            <div>
+              <dt>制定五个主页面的视觉验收标准</dt>
+              <dd>我提供首页、求购、发布、消息、我的五页视觉参考，并把布局、间距、卡片比例与字体层级列为验收项，要求在微信开发者工具里逐页截图对比。</dd>
+            </div>
+            <div>
+              <dt>推进问题修正与技术评审交付</dt>
+              <dd>我将组合商品下架后仍显示在售、依赖安全问题列为优先修复项，并把 PostgreSQL 并发和 GitHub Actions 通过纳入交付门槛。我确定了私有源码评审与公开脱敏展示的交付方式。</dd>
+            </div>
+          </dl>
+          <aside class="evidence" aria-label="项目验收">
+            <h3>项目验收</h3>
+            <ul>
+              <li><strong>113</strong><span>项自动化测试通过</span></li>
+              <li><strong>7 / 7</strong><span>项 PostgreSQL 并发专项通过</span></li>
+              <li><strong>3 / 3</strong><span>项 GitHub Actions 任务通过</span></li>
+            </ul>
+            <p>2026 年 11 月 · 测试环境</p>
+          </aside>
+        </div>
+        <p class="project-notes">技术栈：微信原生小程序、NestJS、PostgreSQL、React 运营后台。开发与验收使用 Codex 协作。</p>
       </section>
 
       <section class="flow" id="flow" aria-labelledby="flow-title">
@@ -70,26 +100,6 @@
         </div>
       </section>
 
-      <section class="contributions" id="contributions" aria-labelledby="contributions-title">
-        <h2 id="contributions-title">开发贡献</h2>
-        <p class="section-intro">微信原生小程序 · NestJS · PostgreSQL · React 运营后台</p>
-        <div class="work">
-          <dl>
-            <div><dt>让列表与结算状态一致</dt><dd>组合中的商品下架后，公开列表同步更新，结算端拦截整套购买。用独立 PostgreSQL 连接验证两个买家同时提交时只生成一笔有效订单。</dd></div>
-            <div><dt>把线下面交走完整</dt><dd>在微信模拟器里实测同校发现、报价、预约、动态确认码和买卖双方互评，再用运营后台核对同一笔测试订单。</dd></div>
-            <div><dt>用回归测试验证修复</dt><dd>覆盖弱网导致的过期响应和 PostgreSQL 测试连接清理竞态，并通过 GitHub Actions 复验。开发和验收过程使用了 Codex 协作。</dd></div>
-          </dl>
-          <aside class="evidence" aria-label="验收记录">
-            <h3>验收记录</h3>
-            <ul>
-              <li><strong>113</strong><span>项自动化测试通过</span></li>
-              <li><strong>7 / 7</strong><span>项 PostgreSQL 并发专项通过</span></li>
-              <li><strong>3 / 3</strong><span>项 GitHub Actions 任务通过</span></li>
-            </ul>
-            <p>2026 年 11 月 · 测试环境</p>
-          </aside>
-        </div>
-      </section>
     </main>
     <footer><span>校园集市 · CampusMarket</span><a href="#top">返回顶部</a></footer>
   </div>

@@ -110,3 +110,4 @@ dialog button:hover { background: var(--sage); }
   .screenshot img { transition: none; }
   .screenshot:hover img { transform: none; }
 }
+.project-notes { margin-top: 1.15rem; color: var(--muted); font-size: .875rem; }
