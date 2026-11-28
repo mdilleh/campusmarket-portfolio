@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="校园集市微信小程序的脱敏作品展示。了解同校闲置交易、求购发布和工程验收。">
+  <meta name="theme-color" content="#f6f8ee">
+  <title>校园集市 · 项目作品</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header layout">
+    <a class="brand" href="#top" aria-label="校园集市，返回顶部"><span class="brand-mark" aria-hidden="true">集</span> 校园集市</a>
+    <nav aria-label="页面导航"><a href="#screens">产品实拍</a><a href="#contributions">开发贡献</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero layout" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">CampusMarket / 微信小程序</p>
+        <h1 id="title">让校园闲置<br>在同校流转</h1>
+        <p class="lead">一个面向学生的二手交易小程序。买卖双方可以在同校发现商品、聊天议价，约在校园公共地点面交，并在小程序内确认交易。</p>
+        <a class="primary-link" href="#screens">查看产品实拍</a>
+      </div>
+      <figure class="hero-visual">
+        <div class="hero-crop"><img src="assets/home.webp" width="518" height="1043" alt="校园集市首页，包含清仓专题、求购入口及二手商品分类" fetchpriority="high"></div>
+        <figcaption>微信开发者工具实拍 · 演示数据</figcaption>
+      </figure>
+    </section>
+    <section class="gallery layout" id="screens" aria-labelledby="screens-title">
+      <div class="section-heading">
+        <h2 id="screens-title">产品实拍</h2>
+        <p>截图来自微信开发者工具，使用虚构校名和演示内容。求购截图中的账号、时间和地点已遮盖。</p>
+      </div>
+      <div class="gallery-grid">
+        <figure>
+          <a class="screen" href="assets/home.webp" aria-label="查看首页完整脱敏截图"><img src="assets/home.webp" width="518" height="1043" alt="首页的搜索栏、毕业清仓专题及分类入口" loading="lazy"></a>
+          <figcaption><strong>同校发现</strong><span>从搜索、商品分类和毕业清仓专题进入。</span></figcaption>
+        </figure>
+        <figure>
+          <a class="screen" href="assets/wanted.webp" aria-label="查看求购广场完整脱敏截图"><img src="assets/wanted.webp" width="518" height="1120" alt="求购广场，展示分类筛选、预算和我有这个按钮" loading="lazy"></a>
+          <figcaption><strong>求购匹配</strong><span>按预算和校区筛选，向求购方发起沟通。</span></figcaption>
+        </figure>
+        <figure>
+          <a class="screen" href="assets/publish.webp" aria-label="查看商品发布完整脱敏截图"><img src="assets/publish.webp" width="518" height="1043" alt="商品发布表单，包含图片、分类、标价、成色和发布按钮" loading="lazy"></a>
+          <figcaption><strong>发布闲置</strong><span>上传图片、填写商品信息，并保存草稿或发布。</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="work" id="contributions" aria-labelledby="work-title">
+      <div class="layout work-layout">
+        <div>
+          <p class="eyebrow">Codex 参与</p>
+          <h2 id="work-title">开发贡献</h2>
+          <p class="work-intro">从商品发布到成交验收，围绕状态一致性、权限和可复现的测试推进交付。</p>
+        </div>
+        <dl>
+          <div><dt>成交链路与状态一致性</dt><dd>修复组合商品下架后的在售状态和弱网下的过期响应，验证报价、预约、面交双确认与互评流程。</dd></div>
+          <div><dt>小程序交互与验收</dt><dd>验证原生控件成交、页面异常状态、弱网重试和图片上传，并从运营后台查对同一笔测试订单。</dd></div>
+          <div><dt>工程质量与交付</dt><dd>升级存在已知漏洞的依赖，加入数据库和客户端回归，从干净源码重新安装构建，整理私有技术评审交付。</dd></div>
+        </dl>
+      </div>
+      <div class="layout metrics" aria-label="技术验收记录">
+        <div><strong>112</strong><span>自动化测试通过</span></div>
+        <div><strong>7</strong><span>PostgreSQL 多连接并发专项通过</span></div>
+        <div><strong>23</strong><span>微信模拟器页面路由验证</span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="layout footer"><span>校园集市 · 项目作品</span><span>2026 年 11 月本地验收</span></footer>
+</body>
+</html>
