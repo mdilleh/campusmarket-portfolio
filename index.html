@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="校园集市个人作品案例。我负责产品规格、五页视觉验收和技术交付推进。">
-  <meta name="theme-color" content="#f8f8f2">
+  <meta name="description" content="校园集市个人作品案例。我的职责包括定义同校交易规则、制定五页视觉验收标准以及推进技术交付。">
+  <meta name="theme-color" content="#f7f8f4">
   <meta property="og:type" content="website">
   <meta property="og:title" content="校园集市 · CampusMarket">
-  <meta property="og:description" content="校园二手交易微信小程序。查看我的产品定义、视觉验收和技术交付贡献。">
+  <meta property="og:description" content="面向同校学生的二手交易小程序。查看我的产品决策、交付贡献与小程序实拍。">
   <meta property="og:url" content="https://mdilleh.github.io/campusmarket-portfolio/">
   <meta property="og:image" content="https://mdilleh.github.io/campusmarket-portfolio/assets/preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="校园集市作品页，展示小程序首页和求购广场">
+  <meta property="og:image:alt" content="校园集市案例封面与微信小程序首页、求购页实拍">
   <link rel="canonical" href="https://mdilleh.github.io/campusmarket-portfolio/">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css">
@@ -20,89 +20,99 @@
   <title>校园集市 · CampusMarket 项目作品</title>
 </head>
 <body id="top">
-  <div class="layout">
-    <header class="masthead">
-      <a class="wordmark" href="#top" aria-label="CampusMarket，返回顶部"><span class="mark" aria-hidden="true"></span>CampusMarket</a>
-      <nav aria-label="页面导航">
-        <a href="#contributions">我的贡献</a>
-        <a href="#screens">产品实拍</a>
-      </nav>
-    </header>
-    <main>
-      <section class="hero" aria-labelledby="title">
-        <div class="hero-copy">
-          <p class="kicker">个人作品 / 微信小程序</p>
-          <h1 id="title">校园集市</h1>
-          <p class="lead">一个校园二手交易小程序。我负责定义同校面交规则、制定视觉验收标准，并推进技术交付。</p>
-          <a class="button" href="#contributions">查看我的贡献</a>
-        </div>
-        <div class="hero-stage" aria-hidden="true">
-          <img class="hero-wanted" src="assets/wanted.webp" alt="" width="518" height="1120">
-          <img class="hero-home" src="assets/home.webp" alt="" width="518" height="1043" fetchpriority="high">
-        </div>
-      </section>
+  <header class="masthead shell">
+    <a class="wordmark" href="#top" aria-label="校园集市，返回顶部"><span class="brand-mark" aria-hidden="true">集</span>校园集市</a>
+    <nav aria-label="页面导航">
+      <a href="#contributions">我的贡献</a>
+      <a href="#screens">产品实拍</a>
+      <a href="#results">项目验收</a>
+    </nav>
+  </header>
 
-      <section class="contributions" id="contributions" aria-labelledby="contributions-title">
+  <main class="shell">
+    <section class="cover" aria-labelledby="title">
+      <img class="cover-campus" src="assets/campus-cover.webp" width="1100" height="440" alt="" fetchpriority="high">
+      <div class="cover-copy">
+        <p class="cover-label">CampusMarket / 微信小程序</p>
+        <h1 id="title">同校交易，<br>就在校园里完成</h1>
+        <p class="cover-summary">我负责定义交易规则、制定五页视觉验收标准，并推进技术评审。</p>
+        <a class="button" href="#contributions">查看我的贡献</a>
+      </div>
+      <div class="cover-screens" aria-hidden="true">
+        <img class="cover-wanted" src="assets/wanted.webp" width="518" height="1120" alt="">
+        <img class="cover-home" src="assets/home.webp" width="518" height="1043" alt="">
+      </div>
+    </section>
+
+    <section class="case" id="contributions" aria-labelledby="contributions-title">
+      <div class="case-aside">
         <h2 id="contributions-title">我的贡献</h2>
-        <div class="work">
-          <dl>
-            <div>
-              <dt>定义产品范围与交易规则</dt>
-              <dd>我把交易范围定在同校，确定一期采用「线下面交、用户自行付款」。我将聊天议价、公共地点预约、双人确认和互评排进成交路径，并要求每条关键需求对应验收测试。</dd>
-            </div>
-            <div>
-              <dt>制定五个主页面的视觉验收标准</dt>
-              <dd>我提供首页、求购、发布、消息、我的五页视觉参考，并把布局、间距、卡片比例与字体层级列为验收项，要求在微信开发者工具里逐页截图对比。</dd>
-            </div>
-            <div>
-              <dt>推进问题修正与技术评审交付</dt>
-              <dd>我将组合商品下架后仍显示在售、依赖安全问题列为优先修复项，并把 PostgreSQL 并发和 GitHub Actions 通过纳入交付门槛。我确定了私有源码评审与公开脱敏展示的交付方式。</dd>
-            </div>
-          </dl>
-          <aside class="evidence" aria-label="项目验收">
-            <h3>项目验收</h3>
-            <ul>
-              <li><strong>113</strong><span>项自动化测试通过</span></li>
-              <li><strong>7 / 7</strong><span>项 PostgreSQL 并发专项通过</span></li>
-              <li><strong>3 / 3</strong><span>项 GitHub Actions 任务通过</span></li>
-            </ul>
-            <p>2026 年 11 月 · 测试环境</p>
-          </aside>
-        </div>
-        <p class="project-notes">技术栈：微信原生小程序、NestJS、PostgreSQL、React 运营后台。</p>
-      </section>
+        <p>产品定义、视觉验收与技术交付</p>
+      </div>
+      <div class="decisions">
+        <article>
+          <h3>把交易范围定在同校</h3>
+          <p>我确定先做「线下面交、用户自行付款」，把聊天议价、公共地点预约、双方确认和互评串成一笔完整交易，并将关键步骤写进验收要求。</p>
+        </article>
+        <article>
+          <h3>把五页参考图变成验收项</h3>
+          <p>我提供首页、求购、发布、消息、我的五个主页面的视觉参考，明确排版、间距、卡片比例和字体层级，并要求用微信开发者工具实拍逐页核对。</p>
+        </article>
+        <article>
+          <h3>明确修复优先级与交付门槛</h3>
+          <p>我优先推动修复组合商品的下架状态和依赖安全问题，明确必须通过 PostgreSQL 并发测试与 GitHub Actions，再分别交付评审源码与脱敏展示页。</p>
+        </article>
+      </div>
+    </section>
 
-      <section class="flow" id="flow" aria-labelledby="flow-title">
-        <h2 id="flow-title">从同校发现到线下面交</h2>
-        <ol>
-          <li><span class="step" aria-hidden="true">01</span><strong>发现与求购</strong><p>在本校浏览闲置，或者发帖说明想买什么。</p></li>
-          <li><span class="step" aria-hidden="true">02</span><strong>议价与预约</strong><p>聊天报价，协商时间，并选定校园公共交易点。</p></li>
-          <li><span class="step" aria-hidden="true">03</span><strong>面交与评价</strong><p>当面核对商品、双方确认交接，再进行互评。</p></li>
-        </ol>
-      </section>
-
-      <section class="screens" id="screens" aria-labelledby="screens-title">
+    <section class="screens" id="screens" aria-labelledby="screens-title">
+      <header class="section-heading">
         <h2 id="screens-title">产品实拍</h2>
-        <p class="section-intro">来自微信开发者工具的脱敏截图，使用演示数据。点击可放大。</p>
-        <div class="gallery">
-          <figure>
-            <a class="screenshot" href="assets/home.webp" aria-label="放大「同校首页」截图"><img src="assets/home.webp" width="518" height="1043" loading="lazy" alt="校园集市首页，包含搜索、毕业清仓专题和商品分类"></a>
-            <figcaption><strong>同校首页</strong><span>按校区、分类或专题浏览闲置。</span></figcaption>
-          </figure>
-          <figure>
-            <a class="screenshot" href="assets/wanted.webp" aria-label="放大「求购广场」截图"><img src="assets/wanted.webp" width="518" height="1120" loading="lazy" alt="求购广场，展示求购预算、分类筛选和我有这个入口"></a>
-            <figcaption><strong>求购广场</strong><span>按预算筛选，通过「我有这个」联系求购方。</span></figcaption>
-          </figure>
-          <figure>
-            <a class="screenshot" href="assets/publish.webp" aria-label="放大「发布闲置」截图"><img src="assets/publish.webp" width="518" height="1043" loading="lazy" alt="商品发布表单，包含图片、标价、成色、草稿和发布按钮"></a>
-            <figcaption><strong>发布闲置</strong><span>整理商品图片、标价和成色，支持保存草稿。</span></figcaption>
-          </figure>
-        </div>
-      </section>
+        <p>微信开发者工具截图，已脱敏并使用演示数据。点击可放大。</p>
+      </header>
+      <div class="gallery">
+        <figure class="feature">
+          <a class="screenshot" href="assets/home.webp" aria-label="放大「同校首页」截图"><img src="assets/home.webp" width="518" height="1043" loading="lazy" alt="校园集市首页，含搜索、毕业清仓专题和商品分类"></a>
+          <figcaption><strong>同校首页</strong><span>按校区、分类和毕业清仓专题发现闲置。</span></figcaption>
+        </figure>
+        <figure>
+          <a class="screenshot" href="assets/wanted.webp" aria-label="放大「求购广场」截图"><img src="assets/wanted.webp" width="518" height="1120" loading="lazy" alt="求购广场，展示求购预算、分类筛选和我有这个入口"></a>
+          <figcaption><strong>求购广场</strong><span>按预算筛选，通过「我有这个」联系对方。</span></figcaption>
+        </figure>
+        <figure>
+          <a class="screenshot" href="assets/publish.webp" aria-label="放大「发布闲置」截图"><img src="assets/publish.webp" width="518" height="1043" loading="lazy" alt="商品发布表单，包含图片、标价、成色和草稿入口"></a>
+          <figcaption><strong>发布闲置</strong><span>填写商品信息，支持发布或保存草稿。</span></figcaption>
+        </figure>
+      </div>
 
-    </main>
-    <footer><span>校园集市 · CampusMarket</span><a href="#top">返回顶部</a></footer>
-  </div>
+      <div class="flow" id="flow">
+        <h3>一笔交易怎么完成</h3>
+        <ol>
+          <li><strong>发现商品</strong><span>浏览同校闲置，也可以自己发求购。</span></li>
+          <li><strong>议价预约</strong><span>聊天商量价格、时间和公共交易地点。</span></li>
+          <li><strong>面交互评</strong><span>当面查验商品，双方确认交接后评价。</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="results" id="results" aria-labelledby="results-title">
+      <header class="section-heading">
+        <h2 id="results-title">项目验收</h2>
+        <p>2026 年 11 月，测试环境与 GitHub Actions 运行记录。</p>
+      </header>
+      <dl class="metrics">
+        <div><dt>113</dt><dd>项自动化测试通过</dd></div>
+        <div><dt>7 <span>/ 7</span></dt><dd>项 PostgreSQL 并发专项通过</dd></div>
+        <div><dt>3 <span>/ 3</span></dt><dd>项 GitHub Actions 任务通过</dd></div>
+      </dl>
+      <p class="stack">技术栈：微信原生小程序、NestJS、PostgreSQL、React 运营后台。</p>
+    </section>
+  </main>
+
+  <footer class="shell">
+    <span>校园集市 / CampusMarket</span>
+    <a href="#top">返回顶部</a>
+  </footer>
 
   <dialog aria-labelledby="preview-title" id="preview">
     <div class="preview-toolbar">
