@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="校园集市个人作品案例。我的职责包括定义同校交易规则、制定五页视觉验收标准以及推进技术交付。">
+  <meta name="description" content="校园集市个人作品案例。从微信小程序到交易后台，展示完整成交流程、并发保护与组合商品状态一致性。">
   <meta name="theme-color" content="#f7f8f4">
   <meta property="og:type" content="website">
   <meta property="og:title" content="校园集市 · CampusMarket">
-  <meta property="og:description" content="面向同校学生的二手交易小程序。查看我的产品决策、交付贡献与小程序实拍。">
+  <meta property="og:description" content="面向同校学生的二手交易小程序。查看我的交易系统设计、核心实现与小程序实拍。">
   <meta property="og:url" content="https://mdilleh.github.io/campusmarket-portfolio/">
   <meta property="og:image" content="https://mdilleh.github.io/campusmarket-portfolio/assets/preview.jpg">
   <meta property="og:image:width" content="1200">
@@ -35,7 +35,7 @@
       <div class="cover-copy">
         <p class="cover-label">CampusMarket / 微信小程序</p>
         <h1 id="title">同校交易，<br>就在校园里完成</h1>
-        <p class="cover-summary">我负责定义交易规则、制定五页视觉验收标准，并推进技术评审。</p>
+        <p class="cover-summary">我把同校买卖从议价、预约到面交确认做成完整流程，并处理了一件闲置被多人同时购买的问题。</p>
         <a class="button" href="#contributions">查看我的贡献</a>
       </div>
       <div class="cover-screens" aria-hidden="true">
@@ -47,20 +47,20 @@
     <section class="case" id="contributions" aria-labelledby="contributions-title">
       <div class="case-aside">
         <h2 id="contributions-title">我的贡献</h2>
-        <p>产品定义、视觉验收与技术交付</p>
+        <p>交易系统设计与全栈实现</p>
       </div>
       <div class="decisions">
         <article>
-          <h3>确定第一版怎么成交、怎么付款</h3>
-          <p>我定下了首批试点学校，决定第一版采用线下面交，由买卖双方自行付款。我还明确了怎样才算成交：双方约好校园公共地点，当面核对商品，各自确认后，订单才能完成、商品才能标为已售。</p>
+          <h3>让一件闲置同时只能有一笔有效订单</h3>
+          <p>两个买家可以同时报价，但卖家接受其中一个报价时，订单和商品状态必须一起更新。我用 PostgreSQL 事务和行锁把接受报价、创建订单、锁定商品放进同一次提交，再用唯一索引限制每件商品最多关联一笔有效订单。并发测试使用独立数据库连接，让两个买家实际争抢同一件商品。</p>
         </article>
         <article>
-          <h3>选定五页参考图，写清界面怎么验收</h3>
-          <p>我为首页、求购、发布、消息和「我的」提供了五张参考图。以首页为例，我明确要求对照搜索框的位置、横幅的比例、分类入口的排列和商品卡片的间距。验收时，我要求提交微信开发者工具中实际运行的截图，逐页与参考图并排比较。</p>
+          <h3>让组合商品的展示和结算遵守同一套规则</h3>
+          <p>毕业清仓时，卖家可以把几件闲置打包出售。早期版本里，单件下架后，整套仍显示在售，买家到结算才被拦住。我把成员状态变化和组合状态更新放进同一事务，公开列表只展示可售成员，整套不可买时同步收起购买入口。升级旧数据时，也保留了运营人员主动下架的决定。</p>
         </article>
         <article>
-          <h3>审核阶段报告，决定哪些问题优先修</h3>
-          <p>我审核了第一阶段报告，要求进入订单开发前先验证真实数据库的多连接并发。后续复验时，我把依赖漏洞和「组合商品下架后仍显示在售」列为优先项。私有仓库的测试又出现连接清理错误，我要求修复后等 GitHub Actions 全部通过，再把版本交给技术人员检查。</p>
+          <h3>从微信小程序到运营后台，跑通同一笔面交</h3>
+          <p>我把聊天议价、公共地点预约、动态码核验、双方确认和互评接到同一笔订单上。验收时，从微信开发者工具里发布商品开始，用两个测试账号走完整个流程，再到 React 运营后台打开同一笔 18.50 元测试订单，核对成交金额和完成状态。</p>
         </article>
       </div>
     </section>
